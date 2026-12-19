@@ -1,0 +1,19 @@
+[
+  {"text": "I am 20 years old.", "keywords": ["age", "years old"]},
+  {"text": "My graduation year is 2028.", "keywords": ["graduation", "graduation year", "graduate"]},
+  {"text": "My name is Aabitha.", "keywords": ["name", "identity", "your name"]},
+  {"text": "I am a third year Computer Science Engineering student.", "keywords": ["year of study", "student", "degree", "branch"]},
+  {"text": "I study at Kathir College of Engineering.", "keywords": ["college", "campus", "education"]},
+  {"text": "My career goal is to become an AI Engineer.", "keywords": ["career goal", "future career", "ambition"]},
+  {"text": "I am currently learning Generative AI and Large Language Models.", "keywords": ["currently learning", "generative AI", "LLMs"]},
+  {"text": "I am doing an internship at Smart Yugam.", "keywords": ["internship", "company", "Smart Yugam"]},
+  {"text": "I have developed an AI chatbot project.", "keywords": ["chatbot project", "projects"]},
+  {"text": "I have developed a Retrieval Augmented Generation project.", "keywords": ["RAG", "retrieval augmented generation", "projects"]},
+  {"text": "I have developed an AI Weather Agent.", "keywords": ["weather agent", "projects"]},
+  {"text": "I have developed a document based AI assistant called DocuMind.", "keywords": ["DocuMind", "document assistant", "projects"]},
+  {"text": "I use Python for AI and Machine Learning development.", "keywords": ["programming language", "Python", "machine learning tools"]},
+  {"text": "I use Google Colab to train machine learning models.", "keywords": ["Google Colab", "training platform", "model training"]},
+  {"text": "I am interested in building AI models from scratch.", "keywords": ["interests", "interest", "hobbies", "AI from scratch"]},
+  {"text": "I want to understand neural networks, transformers, and model training.", "keywords": ["learning goals", "neural networks", "transformers"]},
+  {"text": "My goal is to build my own personal AI language model.", "keywords": ["personal AI language model", "model goal", "own model"]}
+]
